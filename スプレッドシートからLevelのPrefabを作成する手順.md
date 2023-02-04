@@ -32,3 +32,18 @@ LevelLoaderConvertSettings で設定した文字を入れていく
 
 ![2023-02-04_20h52_18](https://user-images.githubusercontent.com/1007057/216766113-e37a2b4f-58f1-49b0-918e-ddac59725a9b.png)
 
+
+## Example
+
+https://docs.google.com/spreadsheets/d/1YlWy3lIQnnFmZ0C4o4WfT6LYqt-YaMiTrFtv3MNil4I/edit#gid=0
+![2023-02-04_20h53_12](https://user-images.githubusercontent.com/1007057/216766172-db2c9c64-1719-4bd8-8e0f-362aa40cc80d.png)
+
+設定ファイル
+![2023-02-04_20h54_25](https://user-images.githubusercontent.com/1007057/216766198-f9c540c2-404a-480d-9a75-c602fb8d5da6.png)
+
+こういうスプレッドシートの場合はこういうPrefabが生成できます
+![2023-02-04_20h53_31](https://user-images.githubusercontent.com/1007057/216766208-7758665c-7e08-40cc-a74a-210786e16eb6.png)
+
+
+
+
