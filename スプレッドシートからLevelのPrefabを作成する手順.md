@@ -24,5 +24,11 @@ LevelLoaderConvertSettings で設定した文字を入れていく
 
 ![2023-02-04_20h46_04](https://user-images.githubusercontent.com/1007057/216765561-9f455e9d-ac3b-4497-809a-d7a25bfc50af.png)
 
-
 ![2023-02-04_20h46_18](https://user-images.githubusercontent.com/1007057/216765563-e64327aa-5350-4285-afad-fdadf404e8af.png)
+
+### SheetIdとSheetNameを入れる
+
+### LoadLevelPatternFromGSSボタンを押す
+
+![2023-02-04_20h52_18](https://user-images.githubusercontent.com/1007057/216766113-e37a2b4f-58f1-49b0-918e-ddac59725a9b.png)
+
