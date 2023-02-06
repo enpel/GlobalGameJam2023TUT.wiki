@@ -32,6 +32,8 @@ LevelLoaderConvertSettings で設定した文字を入れていく
 
 ![2023-02-04_20h52_18](https://user-images.githubusercontent.com/1007057/216766113-e37a2b4f-58f1-49b0-918e-ddac59725a9b.png)
 
+## 注意
+完全に何もデータが無い行は端折られてしまうのですべての行にデータを入れる必要があります
 
 ## Example
 
